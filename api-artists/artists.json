@@ -1,0 +1,21 @@
+{
+    "artists": [
+      { "id": 1, "name": "Foo Fighters", "genre": "Rock", "urlImg": "https://i.scdn.co/image/ab67616100005174c884df599abc793c116cdf15" },
+      { "id": 2, "name": "Michael Jackson", "genre": "Pop", "urlImg": "https://i.scdn.co/image/ab676161000051740e08ea2c4d6789fbf5cbe0aa" },
+      { "id": 3, "name": "Emicida", "genre": "Hip Hop", "urlImg": "https://i.scdn.co/image/ab67616100005174908b4b4bc90e1518b68b4068" },
+      { "id": 4, "name": "Chitãozinho e Xororó", "genre": "Sertanejo", "urlImg": "https://i.scdn.co/image/ab676161000051744606c59411c57f7b49588be4" },
+      { "id": 5, "name": "Mc Coringa", "genre": "Funk", "urlImg": "https://i.scdn.co/image/ab67616d00001e02fe8f6dd361ad0f12b88c7f56" },
+      { "id": 6, "name": "Arlindo Cruz", "genre": "Samba", "urlImg": "https://i.scdn.co/image/ab67616100005174181873f93056642d7b340839" },
+      { "id": 7, "name": "Caetano Veloso", "genre": "MPB", "urlImg": "https://i.scdn.co/image/ab67616100005174e98de50f36cf1aa4bf047757" },
+      { "id": 8, "name": "Skillet", "genre": "Rock", "urlImg": "https://i.scdn.co/image/ab6761610000e5eb21a7fcb28b16068ac7e7680a" },
+      { "id": 9, "name": "Linking Park", "genre": "Rock", "urlImg": "https://i.scdn.co/image/ab6761610000e5eb34e5aa6afc1ba147bfbb0677" },
+      { "id": 10, "name": "NX Zero", "genre": "Rock", "urlImg": "https://portalpopline.com.br/wp-content/uploads/2023/01/nx-zero-logo-800x800.jpg" },
+      { "id": 11, "name": "Ed Sheeren", "genre": "POP", "urlImg": "https://i.scdn.co/image/ab6761610000e5eb12a2ef08d00dd7451a6dbed6"},
+      { "id": 12, "name": "Flow Podcast", "genre": "Podcast", "urlImg": "https://th.bing.com/th/id/R.dfa11eedb15bce43152f50238fca0d42?rik=gr17Z4aQrBR4Ow&pid=ImgRaw&r=0" },
+      { "id": 13, "name": "BTS", "genre": "K-pop", "urlImg": "https://pm1.narvii.com/6907/a249d687dde15bd9e8a075afa6bf6b63c1da6e7br1-1417-1384v2_hq.jpg" },
+      { "id": 14, "name": "Pe. Marcelo Rossi", "genre": "Gospel", "urlImg": "https://i.scdn.co/image/2ffbc74f65f9e346803d6ca025f254378c6869f2" },
+      { "id": 15, "name": "Beatles", "genre": "POP", "urlImg": "https://logosmarcas.net/wp-content/uploads/2020/07/Beatles-Emblema.jpg" },
+      { "id": 16, "name": "Chico Buarque", "genre": "MPB", "urlImg": "https://th.bing.com/th/id/OIP.BE3KA5sicfIi_gV6Z-Z_sgHaHW?rs=1&pid=ImgDetMain" }
+    ]
+  }
+  
